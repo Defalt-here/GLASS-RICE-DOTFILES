@@ -1,0 +1,10 @@
+# You can make apps auto-start here
+# Relevant Hyprland wiki section: https://wiki.hyprland.org/Configuring/Keywords/#executing
+
+# Input method
+# exec-once = fcitx5
+exec-once = sudo systemctl restart bluetooth
+exec-once = waybar &
+exec-once = swww img --transition-type inner /home/ranjan/Pictures/Wallpapers/wallhaven-qrjew7.jpg
+exec-once = killall mako
+exec-once = swaync

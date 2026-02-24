@@ -1,0 +1,83 @@
+* {
+    font: "Figtree 14";
+
+    g-spacing: 12px;
+    g-padding: 14px;
+
+    fg-color: #EAEAEAFF;
+    fgp-color: #AAAAAAFF;
+
+    glass-bg: #0F1115CC;
+    glass-layer: #1A1D23CC;
+    glass-selected: #2A2F38CC;
+    border-glass: #FFFFFF22;
+
+    b-radius: 18px;
+}
+
+configuration {
+    modi: "drun";
+    show-icons: true;
+    icon-theme: "Papirus";
+    display-drun: "";
+}
+
+window {
+    transparency: "real";
+    width: 520px;
+    border-radius: @b-radius;
+    background-color: @glass-bg;
+    border: 1px;
+    border-color: @border-glass;
+    padding: 24px;
+}
+
+mainbox {
+    spacing: 14px;
+    children: ["inputbar", "listview"];
+}
+
+inputbar {
+    padding: 12px;
+    border-radius: 14px;
+    background-color: @glass-layer;
+}
+
+entry {
+    placeholder: "Search Apps";
+    text-color: @fg-color;
+    placeholder-color: @fgp-color;
+}
+
+listview {
+    columns: 1;
+    lines: 7;
+    spacing: 10px;
+    scrollbar: false;
+}
+
+element {
+    padding: 14px;
+    spacing: 14px;
+    border-radius: 16px;
+    background-color: transparent;
+}
+
+element-icon {
+    size: 42px;
+}
+
+element normal.normal {
+    background-color: transparent;
+    text-color: @fg-color;
+}
+
+element alternate.normal {
+    background-color: #1A1D23AA;
+    text-color: @fg-color;
+}
+
+element selected.normal {
+    background-color: @glass-selected;
+    text-color: #FFFFFFFF;
+}
